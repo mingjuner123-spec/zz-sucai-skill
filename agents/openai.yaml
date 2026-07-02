@@ -1,0 +1,4 @@
+interface:
+  display_name: "素材管家"
+  short_description: "整理素材收件箱，提炼语料金句，并维护素材索引与语料库"
+  default_prompt: "Use $zz-sucai-skill to scan 临时收集/, produce a processing report, and wait for confirmation before moving files."
